@@ -1,0 +1,14 @@
+ {
+  "name": "nexacare-support-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "NexaCare Support Assistant with an MCP-powered customer support knowledge base.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  }
+}
