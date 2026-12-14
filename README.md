@@ -64,3 +64,26 @@ word and added spacing pulls them apart.
 | `cors.mjs` | The answers to a browser on another origin, tested in `cors.test.mjs` |
 
 The [Web Components guide](https://tensorpass.app/docs/modules/web-components) lists every attribute of the chat.
+Deployment and Verification
+
+NexaCare Support Assistant is deployed publicly on Render.
+
+Public application: https://nexacare-support-assistant.onrender.com/
+
+MCP Verification
+
+The deployed MCP endpoint was tested successfully.
+
+- "tools/list" returned HTTP 200 OK.
+- The "search_support_knowledge" tool was registered successfully.
+- A password-reset query returned relevant knowledge-base articles.
+- The MCP server responded successfully to the public request.
+
+Available Support Categories
+
+- Account
+- Billing
+- General
+- Subscriptions
+
+Deployment status: Successful.
