@@ -15,7 +15,7 @@ import {
 
 import { prepareMcp } from './cors.mjs';
 
-const PORT = 7107;
+const PORT = Number(process.env.PORT || 7107);
 const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN ?? '';
 
 function supportServer() {
